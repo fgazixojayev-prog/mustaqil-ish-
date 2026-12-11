@@ -1,0 +1,384 @@
+/* ===== Umumiy sozlamalar ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #FFFFFF;
+  color: #1E293B;
+  font-size: 15px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Sahifa ichidagi asosiy kenglik */
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ===== Tugmalar ===== */
+.btn {
+  display: inline-block;
+  background: #1D63ED;
+  color: #FFFFFF;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn-kichik {
+  padding: 5px 10px;
+  font-size: 13px;
+}
+
+.btn-ochiq {
+  background: #FFFFFF;
+  color: #1D63ED;
+  border: 1px solid #1D63ED;
+}
+
+.btn-qizil {
+  background: #DC2626;
+}
+
+/* ===== Yuqori menyu ===== */
+.header {
+  border-bottom: 1px solid #E2E8F0;
+  background: #FFFFFF;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+  color: #1D63ED;
+}
+
+.menu a {
+  margin-right: 20px;
+  color: #475569;
+}
+
+.menu a.faol {
+  color: #1D63ED;
+  font-weight: bold;
+}
+
+/* ===== Katta blok (hero) ===== */
+.hero {
+  background: #F8FAFC;
+  border-bottom: 1px solid #E2E8F0;
+  padding: 60px 0;
+}
+
+.hero-ichi {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.hero-matn {
+  max-width: 520px;
+}
+
+.hero-matn h1 {
+  font-size: 36px;
+  margin-bottom: 24px;
+}
+
+.hero-karta {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  padding: 24px;
+  width: 300px;
+}
+
+.hero-karta h3 {
+  margin-bottom: 8px;
+}
+
+.hero-karta p {
+  color: #64748B;
+}
+
+/* ===== Bo'limlar ===== */
+.bolim {
+  padding: 40px 20px;
+}
+
+.bolim-sarlavha {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.bolim-sarlavha h2 {
+  font-size: 24px;
+}
+
+.bolim-sarlavha a {
+  color: #1D63ED;
+}
+
+/* Qidiruv qatori */
+.qidiruv-qator {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input, select {
+  padding: 10px;
+  border: 1px solid #E2E8F0;
+  border-radius: 6px;
+  background: #F8FAFC;
+  font-size: 14px;
+}
+
+.qidiruv-qator input {
+  flex: 1;
+}
+
+/* ===== Mahsulot kartalari (3 talik) ===== */
+.kartalar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.karta {
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  padding: 20px;
+  background: #FFFFFF;
+}
+
+.karta h3 {
+  margin-bottom: 6px;
+}
+
+.karta .tavsif {
+  color: #64748B;
+  margin-bottom: 14px;
+}
+
+.karta .son {
+  font-size: 26px;
+  font-weight: bold;
+  color: #1D63ED;
+}
+
+/* ===== Partnor brend kartalari ===== */
+.brend-logo {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.brend-1 { color: #16A34A; }
+.brend-2 { color: #0EA5E9; }
+.brend-3 { color: #F59E0B; }
+
+/* ===== Footer ===== */
+.footer {
+  border-top: 1px solid #E2E8F0;
+  padding: 24px 0;
+  background: #FFFFFF;
+  color: #64748B;
+}
+
+.footer .container {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* ===== Kirish oynasi ===== */
+.kirish-oyna {
+  max-width: 380px;
+  margin: 60px auto;
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  padding: 30px;
+}
+
+.kirish-oyna h2 {
+  margin-bottom: 20px;
+}
+
+.kirish-oyna input {
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+.kirish-oyna .btn {
+  width: 100%;
+}
+
+.test-hisob {
+  margin-top: 20px;
+  background: #F8FAFC;
+  border-radius: 6px;
+  padding: 12px;
+  font-size: 13px;
+  color: #475569;
+}
+
+.xabar {
+  color: #DC2626;
+  margin-top: 10px;
+  min-height: 18px;
+}
+
+/* ===== Kabinet (chap menyu + asosiy qism) ===== */
+.kabinet {
+  display: flex;
+  min-height: 100vh;
+}
+
+.yon-menyu {
+  width: 220px;
+  border-right: 1px solid #E2E8F0;
+  padding: 20px;
+  background: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+}
+
+.yon-menyu .logo {
+  margin-bottom: 30px;
+}
+
+.yon-menyu .bo-lim {
+  font-size: 12px;
+  color: #94A3B8;
+  margin: 16px 0 8px;
+}
+
+.yon-menyu a {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 6px;
+  color: #475569;
+  margin-bottom: 4px;
+}
+
+.yon-menyu a.faol {
+  background: #EFF6FF;
+  color: #1D63ED;
+  font-weight: bold;
+}
+
+.yon-menyu .chiqish {
+  margin-top: auto;
+  color: #DC2626;
+}
+
+.asosiy {
+  flex: 1;
+  padding: 30px;
+  background: #FFFFFF;
+}
+
+.sarlavha-qator {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.sarlavha-qator h2 {
+  font-size: 24px;
+}
+
+.yorliq {
+  background: #EFF6FF;
+  color: #1D63ED;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+/* Jadval */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+}
+
+th, td {
+  text-align: left;
+  padding: 12px;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+th {
+  background: #F8FAFC;
+  color: #475569;
+  font-size: 13px;
+}
+
+/* Admin: yangi mahsulot qutisi */
+.qutisi {
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.qutisi h3 {
+  margin-bottom: 12px;
+}
+
+.qutisi-qator {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* ===== Telefon uchun moslashish ===== */
+@media (max-width: 800px) {
+  .hero-ichi {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-karta {
+    width: 100%;
+  }
+
+  .kartalar {
+    grid-template-columns: 1fr;
+  }
+
+  .kabinet {
+    flex-direction: column;
+  }
+
+  .yon-menyu {
+    width: 100%;
+  }
+}

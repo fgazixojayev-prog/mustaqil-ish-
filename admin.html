@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ali Warehouse — Admin panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<!-- Sahifa ochilganda: faqat admin kirishi mumkin, jadvallarni chizadi -->
+<body onload="tekshir('admin'); yorliqniQoy(); adminJadvalniChiz(); foydalanuvchilarniChiz();">
+
+  <div class="kabinet">
+
+    <!-- Chap menyu -->
+    <aside class="yon-menyu">
+      <a href="index.html" class="logo">Ombor Hisobi</a>
+
+      <div class="bo-lim">BOSHQARUV</div>
+      <a href="mahsulotlar.html">Mahsulotlar</a>
+      <a href="admin.html" id="adminHavola" class="faol" style="display:none;">Admin panel</a>
+
+      <a href="#" class="chiqish" onclick="chiqish(); return false;">Chiqish</a>
+    </aside>
+
+    <!-- Asosiy qism -->
+    <main class="asosiy">
+      <div class="sarlavha-qator">
+        <h2>03 · Admin panel</h2>
+        <span class="yorliq" id="yorliq">Administrator</span>
+      </div>
+
+      <!-- Yangi mahsulot qo'shish qutisi -->
+      <div class="qutisi">
+        <h3>Yangi mahsulot qo'shish</h3>
+        <div class="qutisi-qator">
+          <input id="nomi" placeholder="Mahsulot nomi">
+          <input id="miqdor" type="number" min="0" placeholder="Soni">
+          <button class="btn" onclick="qoshish()">+ Qo'shish</button>
+        </div>
+        <p id="xabar" class="xabar"></p>
+      </div>
+
+      <!-- Qidiruv -->
+      <div class="qidiruv-qator">
+        <input id="qidiruv" placeholder="Mahsulot nomi bo'yicha qidirish" oninput="adminJadvalniChiz()">
+      </div>
+
+      <p id="jami"></p>
+
+      <!-- Mahsulotlar jadvali -->
+      <table>
+        <thead>
+          <tr>
+            <th>Mahsulot nomi</th>
+            <th>Qolgan soni</th>
+            <th>Amallar</th>
+          </tr>
+        </thead>
+        <tbody id="jadval"></tbody>
+      </table>
+
+      <!-- Foydalanuvchilarni boshqarish (oddiy foydalanuvchi qo'shish) -->
+      <div class="qutisi" style="margin-top:40px;">
+        <h3>Foydalanuvchilarni boshqarish</h3>
+        <div class="qutisi-qator">
+          <input id="yangiLogin" placeholder="Login">
+          <input id="yangiParol" type="password" placeholder="Parol">
+          <select id="yangiRol">
+            <option value="user">Foydalanuvchi</option>
+            <option value="admin">Administrator</option>
+          </select>
+          <button class="btn" onclick="foydalanuvchiQoshish()">+ Qo'shish</button>
+        </div>
+        <p id="foydXabar" class="xabar"></p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Login</th>
+              <th>Rol</th>
+              <th>Amal</th>
+            </tr>
+          </thead>
+          <tbody id="foydalanuvchilarJadval"></tbody>
+        </table>
+      </div>
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

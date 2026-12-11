@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ali Warehouse — Kirish</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Yuqori menyu -->
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="logo">ali warehouse</a>
+      <nav class="menu">
+        <a href="partnorlar.html">Partnorlar</a>
+        <a href="index.html">Tovarlar</a>
+      </nav>
+      <a href="kirish.html" class="btn">Kirish</a>
+    </div>
+  </header>
+
+  <!-- Kirish oynasi -->
+  <div class="kirish-oyna">
+    <h2>Kirish</h2>
+
+    <!-- Login va parol -->
+    <input id="login" placeholder="Login">
+    <input id="parol" type="password" placeholder="Parol">
+
+    <button class="btn" onclick="kirish()">Kirish</button>
+
+    <!-- Xato bo'lsa shu yerda xabar chiqadi -->
+    <p id="xabar" class="xabar"></p>
+
+    <!-- Test uchun tayyor akkauntlar -->
+    <div class="test-hisob">
+      <p><b>Foydalanuvchi:</b> user / 1234</p>
+      <p><b>Administrator:</b> admin / 1234</p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <span>ali warehouse</span>
+      <span>Sodda ombor boshqaruvi</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

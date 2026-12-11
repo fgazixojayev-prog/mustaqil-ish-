@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ali Warehouse — Mahsulotlar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<!-- Sahifa ochilganda: kirganmi tekshiradi, yorliqni qo'yadi, jadvalni chizadi -->
+<body onload="tekshir('user'); yorliqniQoy(); jadvalniChiz();">
+
+  <div class="kabinet">
+
+    <!-- Chap menyu -->
+    <aside class="yon-menyu">
+      <a href="index.html" class="logo">Ombor Hisobi</a>
+
+      <div class="bo-lim">BOSHQARUV</div>
+      <a href="mahsulotlar.html" class="faol">Mahsulotlar</a>
+
+      <!-- Faqat admin kirganda ko'rinadi (script.js boshqaradi) -->
+      <a href="admin.html" id="adminHavola" style="display:none;">Admin panel</a>
+
+      <!-- Chiqish: rolni o'chirib kirish sahifasiga o'tadi -->
+      <a href="#" class="chiqish" onclick="chiqish(); return false;">Chiqish</a>
+    </aside>
+
+    <!-- Asosiy qism -->
+    <main class="asosiy">
+      <div class="sarlavha-qator">
+        <h2>02 · Mahsulotlar</h2>
+        <!-- Foydalanuvchi yoki Administrator yorlig'i -->
+        <span class="yorliq" id="yorliq">Foydalanuvchi</span>
+      </div>
+
+      <!-- Qidiruv: yozgan sari jadval filtrlanadi -->
+      <div class="qidiruv-qator">
+        <input id="qidiruv" placeholder="Mahsulot nomi bo'yicha qidirish" oninput="jadvalniChiz()">
+      </div>
+
+      <!-- Jami mahsulot soni (script.js yozadi) -->
+      <p id="jami"></p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Mahsulot nomi</th>
+            <th>Qolgan soni</th>
+          </tr>
+        </thead>
+        <tbody id="jadval"></tbody>
+      </table>
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
